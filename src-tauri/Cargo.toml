@@ -23,13 +23,13 @@ tauri-plugin-dialog = "2"
 tauri-plugin-opener = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-rusqlite = { version = "0.40", features = ["bundled"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
 chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
 # native-tls = SChannel on Windows: no bundled crypto library, smaller binary.
 reqwest = { version = "0.13", default-features = false, features = ["json", "native-tls"] }
 sha2 = "0.11"
 anyhow = "1"
-parking_lot = "0.12"
+parking_lot = "0.13"
 log = { version = "0.4", features = ["std"] }
 base64 = "0.23"
 crc32fast = "1"
@@ -38,7 +38,7 @@ image = { version = "0.25", default-features = false, features = ["png", "bmp"] 
 
 clipboard-win = { version = "5", features = ["monitor"] }
 keyring = { version = "3", features = ["windows-native"] }
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
   "Win32_Foundation",
   "Win32_Graphics_Dwm",
   "Win32_Graphics_Gdi",
@@ -55,7 +55,7 @@ windows-sys = { version = "0.61", features = [
   "Win32_UI_WindowsAndMessaging",
 ] }
 # WinRT, for the OCR engine built into Windows.
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
   "Foundation",
   "Foundation_Collections",
   "Graphics_Imaging",
